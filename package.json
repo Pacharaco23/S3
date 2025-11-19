@@ -1,0 +1,16 @@
+{
+  "name": "mi-proyecto-aws",
+  "version": "1.0.0",
+  "description": "App para subir productos a RDS y S3",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1648.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.10.1"
+  }
+}
